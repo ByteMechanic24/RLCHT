@@ -1,0 +1,21 @@
+#tech stack being used here:
+           #FRONTEND
+<!-- [React js + Java Script ] -->
+               +
+           #BACKEND
+<!-- [Javascript/Node.js] -->
+                +
+        #REAL-TIME ARCHITECTURE
+        <!-- [Socket.io] -->
+
+#DATABASE:
+##MongoDb to store the data
+
+#WEB FRAMEWORK:
+##Express.js(saves time, makes code cleaner and more organized,handles common tasks(like routing, error routing etc.))
+
+#node js is our javascript runtime
+
+#React: frontend lib
+
+#Socket io : Real time communication library
